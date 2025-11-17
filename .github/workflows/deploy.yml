@@ -38,7 +38,7 @@ jobs:
           # Update this to match your repository name
           # For user/org pages, use: VITE_BASE_PATH=/
           # For project pages, use: VITE_BASE_PATH=/repository-name/
-          VITE_BASE_PATH: /PopularSource/
+          VITE_BASE_PATH: /super-enigma/
       
       - name: Setup Pages
         uses: actions/configure-pages@v4

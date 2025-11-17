@@ -41,3 +41,12 @@ lerna-debug.log*
 # GitHub Pages
 .gh-pages/
 
+# Cursor/IDE specific
+extensions/
+ide_state.json
+argv.json
+cli-config.json
+projects/
+public.old/
+server.js
+
